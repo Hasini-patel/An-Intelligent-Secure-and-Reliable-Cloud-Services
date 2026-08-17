@@ -1,0 +1,14 @@
+pennylane
+PennyLane-Lightning
+qiskit
+numpy
+torch
+fastapi
+uvicorn
+pydantic
+streamlit
+pandas
+plotly
+cryptography
+sqlalchemy
+redis
